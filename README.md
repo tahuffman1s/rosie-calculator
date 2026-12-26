@@ -3,8 +3,8 @@
 A calculator drawn for e-ink, with basic and scientific keys. App id `eros.calculator`, no
 permissions, no network: everything is on the reader.
 
-![Basic keys](../../docs/screenshots/calculator-typing.png)
-![Scientific keys](../../docs/screenshots/calculator-scientific.png)
+![Basic keys](docs/screenshots/calculator-typing.png)
+![Scientific keys](docs/screenshots/calculator-scientific.png)
 
 ## Using it
 
@@ -53,7 +53,7 @@ keys, and the display.
 
 ```
 cargo test -p rosie-calculator
-ROSIE_PLATFORM=sim ROSIE_SIM_SCRIPT=apps/calculator/sim/scientific.txt ROSIE_SIM_OUT=out.png \
+ROSIE_PLATFORM=sim ROSIE_SIM_SCRIPT=sim/scientific.txt ROSIE_SIM_OUT=out.png \
   CALCULATOR_DEMO=scientific cargo run -p rosie-calculator
 ```
 
@@ -61,3 +61,10 @@ ROSIE_PLATFORM=sim ROSIE_SIM_SCRIPT=apps/calculator/sim/scientific.txt ROSIE_SIM
 in `sim/` make the screenshots in `docs/screenshots/calculator-*.png`: each names its scene in
 its first line (`CALCULATOR_DEMO=<scene>`, scenes in `src/ui/demo.rs`); `sim/keys.txt` taps a
 sum on the keys of a fresh calculator.
+
+## Releases
+
+A push to `main` with a new version in `app.toml` (and the same in `Cargo.toml`) is tested, built and
+released here as `v<version>` by the workflow all of Rosie's apps share
+([rosie-apps](https://github.com/tahuffman1s/rosie-apps), `app.yml`). Rosie's store, whose signed
+index rosie-apps keeps, takes the latest release from here.
