@@ -1,6 +1,6 @@
 [package]
 name = "rosie-calculator"
-version = "0.1.4"
+version = "0.1.5"
 edition = "2021"
 license = "AGPL-3.0-or-later"
 repository = "https://github.com/tahuffman1s/rosie-calculator"
@@ -14,7 +14,7 @@ name = "calculator"
 path = "src/main.rs"
 
 [dependencies]
-rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "c18d6b656720" }
+rosie-app = { git = "https://github.com/tahuffman1s/rosie-sdk", rev = "ef282de03305" }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
